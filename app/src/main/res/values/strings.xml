@@ -2,4 +2,7 @@
 
 <resources>
     <string name="app_name">HoangTranTran-N01613506</string>
+    <string name="portrait">Portrait HoangTranTran N01613506</string>
+    <string name="enter_text">Enter 6 digits</string>
+    <string name="start">Start</string>
 </resources>
