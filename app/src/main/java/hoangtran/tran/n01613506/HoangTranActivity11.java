@@ -42,7 +42,7 @@ public class HoangTranActivity11 extends AppCompatActivity {
                             long value = Long.parseLong(input);
                             intent.putExtra("number", value);
                         } catch (NumberFormatException e) {
-                            Log.e(getString(R.string.tag), getString(R.string.invalid_msg), e);
+                            Log.e(getString(R.string.tag), getString(R.string.invalid), e);
                         }
                     }
                     editNumber.setText("");

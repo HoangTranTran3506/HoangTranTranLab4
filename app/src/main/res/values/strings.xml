@@ -7,8 +7,8 @@
     <string name="start">Start</string>
     <string name="full_name">HOANGTRANTRAN</string>
     <string name="tag">MainActivity</string>
-    <string name="invalid_msg">Invalid number format</string>
-    <string name="std_id">N01238459</string>
+    <string name="invalid">Invalid number format</string>
+    <string name="std_id">N01613506</string>
     <string name="resume">" - App resumed"</string>
     <string name="dial">Dial</string>
     <string name="exit">Exit</string>
