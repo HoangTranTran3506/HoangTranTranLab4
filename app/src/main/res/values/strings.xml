@@ -5,4 +5,18 @@
     <string name="portrait">Portrait HoangTranTran N01613506</string>
     <string name="enter_text">Enter 6 digits</string>
     <string name="start">Start</string>
+    <string name="full_name">HOANGTRANTRAN</string>
+    <string name="tag">MainActivity</string>
+    <string name="invalid_msg">Invalid number format</string>
+    <string name="std_id">N01238459</string>
+    <string name="resume">" - App resumed"</string>
+    <string name="dial">Dial</string>
+    <string name="exit">Exit</string>
+    <string name="help">Help</string>
+    <string name="img_btn">Rotating</string>
+    <string name="second_screen">My Second Screen from Hoang Tran Tran - N01613506</string>
+    <string name="landscape">Landscape Hoang Tran Tran N01613506</string>
+    <string name="no_num">No number received.</string>
+
+
 </resources>

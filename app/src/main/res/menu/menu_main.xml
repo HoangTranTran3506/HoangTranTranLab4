@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_dial"
+        android:icon="@drawable/icon_dial"
+        android:title="@string/dial"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_exit"
+        android:icon="@drawable/icon_exit"
+        android:title="@string/exit"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_help"
+        android:title="@string/help"
+        android:icon="@drawable/icon_help"
+        app:showAsAction="never" />
+    </menu>
+
